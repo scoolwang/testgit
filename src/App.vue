@@ -5,6 +5,7 @@ const PRESETS = [
   { minutes: 5, label: '5 分钟' },
   { minutes: 15, label: '15 分钟' },
   { minutes: 30, label: '30 分钟' },
+  { minutes: 60, label: '1 小时' },
 ]
 
 const RING_RADIUS = 124
