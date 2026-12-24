@@ -321,7 +321,7 @@ body {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.28em;
-  color: #4f59c8;
+  color: #c2410c;
 }
 
 .card-head h1 {
